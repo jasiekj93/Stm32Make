@@ -34,7 +34,7 @@ all: library testLibrary tests
 
 library: $(lib_dir)/$(target).a
 
-testLibrary: 
+testLibrary: library
 	+@$(MAKE) -C . library PLATFORM=Pc32
 
 tests: testLibrary
